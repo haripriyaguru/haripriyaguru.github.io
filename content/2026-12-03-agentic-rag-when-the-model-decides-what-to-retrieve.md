@@ -1,5 +1,5 @@
 Title: Agentic RAG: When the Model Decides What to Retrieve
-Date: 2027-07-18
+Date: 2027-12-03
 Category: GenAI
 Tags: GenAI, RAG, AI-agents, agentic-RAG, tool-use, retrieval
 Slug: agentic-rag-when-the-model-decides-what-to-retrieve
